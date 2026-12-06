@@ -1,8 +1,8 @@
-version: 1.6.2
+version: 1.7.1
 files:
-  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.6.2/chat-studio-win32-x64.exe
-    sha512: qJasmUQSk7fzM8jAPY9HNa+hgR/piT1OMePFIF07tkD5JWpwFM6NRgXd1BV5qDvZEpJ43v7QdspwsrXZ3xauyg==
-    size: 240827736
-path: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.6.2/chat-studio-win32-x64.exe
-sha512: qJasmUQSk7fzM8jAPY9HNa+hgR/piT1OMePFIF07tkD5JWpwFM6NRgXd1BV5qDvZEpJ43v7QdspwsrXZ3xauyg==
-releaseDate: '2026-10-17T19:20:25.108Z'
+  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.7.1/chat-studio-win32-x64.exe
+    sha512: cJBL/oAmVgwhmhBGfNGO9GB037lLoYUn75BnIvVN89NrYIwIluLIcZ3fjfNMYbl/1+ylHiSx9cc7NzTuE6geEQ==
+    size: 243297660
+path: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.7.1/chat-studio-win32-x64.exe
+sha512: cJBL/oAmVgwhmhBGfNGO9GB037lLoYUn75BnIvVN89NrYIwIluLIcZ3fjfNMYbl/1+ylHiSx9cc7NzTuE6geEQ==
+releaseDate: '2026-12-04T20:33:17.986Z'

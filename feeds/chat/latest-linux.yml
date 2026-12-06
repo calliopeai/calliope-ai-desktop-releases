@@ -1,12 +1,12 @@
-version: 1.6.2
+version: 1.7.1
 files:
-  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.6.2/chat-studio-linux-x86_64.AppImage
-    sha512: YxzxEM5FyaXK9CghBLAFHpTWYirSCCTYiX4A7/ahW3jHALiwCLfazGOajyiLCkE4jghYp56tmYiaDiq1KqMXNA==
-    size: 338338820
-    blockMapSize: 353304
-  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.6.2/chat-studio-linux-amd64.deb
-    sha512: qr/9umN+dlmBU8ArSAT7+qW9FeUXC5i6Z6vEgNmYvhxCwIwaqLwACm9SIFtxWCVpLqL7kVQFtIFBVhOiMmBdGg==
-    size: 262107728
-path: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.6.2/chat-studio-linux-x86_64.AppImage
-sha512: YxzxEM5FyaXK9CghBLAFHpTWYirSCCTYiX4A7/ahW3jHALiwCLfazGOajyiLCkE4jghYp56tmYiaDiq1KqMXNA==
-releaseDate: '2026-10-17T19:28:41.478Z'
+  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.7.1/chat-studio-linux-x86_64.AppImage
+    sha512: Qtr3/P7YtVL6lGMhygiwTK2TsXSbTH7imzmgNagFouyKHfHXcIf04eeK9mIwTN7s5N5SH1oVbGet2hzPCNqgqQ==
+    size: 343446054
+    blockMapSize: 356922
+  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.7.1/chat-studio-linux-amd64.deb
+    sha512: 91AAZP018l5asPB4Yh5w7mTpwXGxMgoxx75V/6CYQzXzkCPEBPMVmXjrtoZDJoxtPjZG+WilN8Lox9o3BQbSDA==
+    size: 266976696
+path: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.7.1/chat-studio-linux-x86_64.AppImage
+sha512: Qtr3/P7YtVL6lGMhygiwTK2TsXSbTH7imzmgNagFouyKHfHXcIf04eeK9mIwTN7s5N5SH1oVbGet2hzPCNqgqQ==
+releaseDate: '2026-12-04T20:39:08.535Z'

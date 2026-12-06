@@ -1,11 +1,11 @@
-version: 1.6.2
+version: 1.7.1
 files:
-  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.6.2/chat-studio-darwin-arm64.zip
-    sha512: gqKu6MaiXA2wPGJmD5dv2so9lGBkWbm9u+UlfkVriSUIh0WitvelxQZgTLeI36SXSUFafwcrUAJc6JmJ8kIvoA==
-    size: 304320971
-  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.6.2/chat-studio-darwin-arm64.dmg
-    sha512: 8kXIinKZwBizPzlQQz1TlLNihalikT+9YvWvdOOsU5er06tlBeH4r9sHxFSp6Sjk3uhn2IXSJnNrOpbWQRGD/A==
-    size: 293116485
-path: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.6.2/chat-studio-darwin-arm64.zip
-sha512: gqKu6MaiXA2wPGJmD5dv2so9lGBkWbm9u+UlfkVriSUIh0WitvelxQZgTLeI36SXSUFafwcrUAJc6JmJ8kIvoA==
-releaseDate: '2026-10-17T19:40:50.103Z'
+  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.7.1/chat-studio-darwin-arm64.zip
+    sha512: e5Qjql9XjTr0I8mP1niyXyVfb/21V++S6uSHBaKExaf6+/vZTipDvx0oQOcw8EfA6U6V+IK2mWAlR/gz9HB00A==
+    size: 309271609
+  - url: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.7.1/chat-studio-darwin-arm64.dmg
+    sha512: Xy9M9LmuhxWV+zWj241ClvQK97YE2/dVToXRLX7H23dEN37fZpDmMlJnFtmOcFKA2jdjwLFdvKJUugmHKr2sug==
+    size: 297638803
+path: https://github.com/calliopeai/calliope-ai-desktop-releases/releases/download/chat-v1.7.1/chat-studio-darwin-arm64.zip
+sha512: e5Qjql9XjTr0I8mP1niyXyVfb/21V++S6uSHBaKExaf6+/vZTipDvx0oQOcw8EfA6U6V+IK2mWAlR/gz9HB00A==
+releaseDate: '2026-12-05T23:57:22.585Z'
